@@ -1,0 +1,37 @@
+{
+  "name": "multi-vendor-pwa-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frontend-only PWA for Multi-Vendor E-Commerce (React, Redux Toolkit, Vite, MUI)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js,.jsx"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^5.14.7",
+    "@mui/material": "^5.14.7",
+    "@reduxjs/toolkit": "^1.9.5",
+    "axios": "^1.4.0",
+    "chart.js": "^4.4.0",
+    "formik": "^2.4.0",
+    "framer-motion": "^10.12.16",
+    "i18next": "^25.6.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0",
+    "react-i18next": "^16.2.0",
+    "react-redux": "^8.1.1",
+    "react-router-dom": "^6.17.0",
+    "yup": "^1.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "eslint": "^8.50.0",
+    "vite": "^5.2.0",
+    "vite-plugin-pwa": "^0.17.0"
+  }
+}
