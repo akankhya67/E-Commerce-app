@@ -74,6 +74,7 @@ export default defineConfig({
   ],
   build: {
     rollupOptions: {
+      external: [],
       output: {
         manualChunks: {
           'react-vendor': ['react', 'react-dom', 'react-router-dom'],
